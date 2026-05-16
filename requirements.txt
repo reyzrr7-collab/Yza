@@ -1,0 +1,5 @@
+requests
+aiohttp
+understat
+tavily-python
+python-telegram-bot
